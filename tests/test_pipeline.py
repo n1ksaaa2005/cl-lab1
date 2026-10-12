@@ -59,6 +59,21 @@ class TokenizerTests(unittest.TestCase):
     def test_min_token_length_excludes_short(self):
         """При min_token_length=2 односимвольные токены исчезают."""
         self.assertEqual(tokenize("я и кот", min_token_length=2), ["кот"])
+            # ===== Тесты для уровня «5» =====
+
+    def test_long_dash_not_kept(self):
+        """Длинное тире «—» не считается частью токена, даже при keep_hyphenated=True."""
+        self.assertEqual(
+            tokenize("Москва—Рига", keep_hyphenated=True),
+            ["москва", "рига"],
+        )
+
+    def test_letter_digit_hyphen_splits(self):
+        """Дефис между буквой и цифрой разрывает токен: остаётся буквенная часть."""
+        self.assertEqual(
+            tokenize("COVID-19", keep_hyphenated=True),
+            ["covid"],
+        )
 
 
 
