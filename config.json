@@ -1,0 +1,9 @@
+{
+  "input_file": "data/raw/homework_texts.csv",
+  "output_file": "outputs/homework_summary.csv",
+  "dataset_version": "module01_homework_v1",
+  "method_version": "regex_tokenizer_v2",
+  "lowercase": true,
+  "keep_hyphenated": false,
+  "min_token_length": 1
+}
