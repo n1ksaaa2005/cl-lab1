@@ -78,7 +78,14 @@ def load_rows(path: Path) -> list[dict[str, str]]:
             raise ValueError(f"Нет обязательных столбцов: {sorted(missing)}")
         rows = list(reader)
 
-    ids = [row["document_id"] for row in rows]
+    ids = []
+    for line_no, row in enumerate(rows, start=2):
+        if None in row or row.get("text") is None:
+            raise ValueError(f"Некорректная строка CSV {line_no}: отсутствует text или есть лишние поля")
+        doc_id = row.get("document_id")
+        if not isinstance(doc_id, str) or not doc_id.strip():
+            raise ValueError(f"Пустой document_id в строке CSV {line_no}")
+        ids.append(doc_id)
     if len(ids) != len(set(ids)):
         raise ValueError("Значения document_id должны быть уникальными")
     return rows
