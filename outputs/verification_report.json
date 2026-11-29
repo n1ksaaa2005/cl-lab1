@@ -1,0 +1,219 @@
+{
+  "source_commit": "3a8e09fa85a5f717b8edffd9c5385fcfd416162f",
+  "artifact": "laboratory-results.zip",
+  "run_date": "2026-11-29",
+  "environment": {
+    "python_version": "3.13.18",
+    "python_executable": "/opt/hostedtoolcache/Python/3.13.18/x64/bin/python",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "external_packages": []
+  },
+  "verification": "Archive CRC and all six output/environment hashes and five experimental config hashes checked; all five saved experiment CSVs match generated output byte-for-byte.",
+  "runs": [
+    {
+      "condition": "A",
+      "source_commit": "3a8e09fa85a5f717b8edffd9c5385fcfd416162f",
+      "original_manifest_git_blob_sha": "30f97493e7560f232afd7116254e0eb2ddf8434a",
+      "config": {
+        "input_file": "data/raw/homework_texts.csv",
+        "output_file": "outputs/A.csv",
+        "dataset_version": "module01_homework_v1",
+        "method_version": "regex_tokenizer_v2",
+        "lowercase": true,
+        "keep_hyphenated": false,
+        "min_token_length": 1
+      },
+      "manifest": {
+        "run_id": "2026-11-29T14:02:12.017251+00:00",
+        "dataset_version": "module01_homework_v1",
+        "method_version": "regex_tokenizer_v2",
+        "model_version": "not_applicable_lab1",
+        "split_version": "not_applicable_lab1",
+        "git_commit": "not_available",
+        "python_version": "3.13.18",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "input_file": "data/raw/homework_texts.csv",
+        "input_sha256": "7420f3d9ada0ff181a5d6951c25b09c0e9e49c0697b70df0f23bb23c6f79e41c",
+        "config_file": "config.json",
+        "config_sha256": "4aa679ee3f8d2634e44d912392ae4631594e805e8bdc66e0ad04b3b4fc089834",
+        "code_file": "src/pipeline.py",
+        "code_sha256": "02641ec5e775578dc78f8605fe20d83a78d45ca26040910087b029a6b5f31565",
+        "tests_sha256": "ba7dd2df4072f7050e842ba8dca138d89e22961d9ecf1925c280f1e3e88a3a16",
+        "environment_file": "environment.json",
+        "environment_sha256": "6cc1eca15e159945147029dab2d81e9173c6a9701faea20372d82f11f3cc2f54",
+        "output_file": "outputs/A.csv",
+        "output_sha256": "99035518ebdbb221b40da99bf6d0790b3fcd4536f8d356c65183d78ca892ad6a",
+        "document_count": 24,
+        "parameters": {
+          "lowercase": true,
+          "keep_hyphenated": false,
+          "min_token_length": 1
+        }
+      }
+    },
+    {
+      "condition": "B",
+      "source_commit": "3a8e09fa85a5f717b8edffd9c5385fcfd416162f",
+      "original_manifest_git_blob_sha": "d1b67107fadbadb1d9efa7c57e531b3a213a4580",
+      "config": {
+        "input_file": "data/raw/homework_texts.csv",
+        "output_file": "outputs/B.csv",
+        "dataset_version": "module01_homework_v1",
+        "method_version": "regex_tokenizer_v2",
+        "lowercase": true,
+        "keep_hyphenated": true,
+        "min_token_length": 1
+      },
+      "manifest": {
+        "run_id": "2026-11-29T14:02:12.079256+00:00",
+        "dataset_version": "module01_homework_v1",
+        "method_version": "regex_tokenizer_v2",
+        "model_version": "not_applicable_lab1",
+        "split_version": "not_applicable_lab1",
+        "git_commit": "not_available",
+        "python_version": "3.13.18",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "input_file": "data/raw/homework_texts.csv",
+        "input_sha256": "7420f3d9ada0ff181a5d6951c25b09c0e9e49c0697b70df0f23bb23c6f79e41c",
+        "config_file": "config.json",
+        "config_sha256": "011c2971805057f492666c5c48a1c8ccf412fcff1f2909204ad11a4fe71c5418",
+        "code_file": "src/pipeline.py",
+        "code_sha256": "02641ec5e775578dc78f8605fe20d83a78d45ca26040910087b029a6b5f31565",
+        "tests_sha256": "ba7dd2df4072f7050e842ba8dca138d89e22961d9ecf1925c280f1e3e88a3a16",
+        "environment_file": "environment.json",
+        "environment_sha256": "6cc1eca15e159945147029dab2d81e9173c6a9701faea20372d82f11f3cc2f54",
+        "output_file": "outputs/B.csv",
+        "output_sha256": "6f441222d454eab84644db2b209fa5729311b0af48618936f2b6f9853ba8c14d",
+        "document_count": 24,
+        "parameters": {
+          "lowercase": true,
+          "keep_hyphenated": true,
+          "min_token_length": 1
+        }
+      }
+    },
+    {
+      "condition": "C",
+      "source_commit": "3a8e09fa85a5f717b8edffd9c5385fcfd416162f",
+      "original_manifest_git_blob_sha": "0acf90b02a8b97c84534296df8eeb3ce24afa932",
+      "config": {
+        "input_file": "data/raw/homework_texts.csv",
+        "output_file": "outputs/C.csv",
+        "dataset_version": "module01_homework_v1",
+        "method_version": "regex_tokenizer_v2",
+        "lowercase": true,
+        "keep_hyphenated": false,
+        "min_token_length": 2
+      },
+      "manifest": {
+        "run_id": "2026-11-29T14:02:12.142008+00:00",
+        "dataset_version": "module01_homework_v1",
+        "method_version": "regex_tokenizer_v2",
+        "model_version": "not_applicable_lab1",
+        "split_version": "not_applicable_lab1",
+        "git_commit": "not_available",
+        "python_version": "3.13.18",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "input_file": "data/raw/homework_texts.csv",
+        "input_sha256": "7420f3d9ada0ff181a5d6951c25b09c0e9e49c0697b70df0f23bb23c6f79e41c",
+        "config_file": "config.json",
+        "config_sha256": "5e2a414c9a81b744729571109330d1c6bd2e6725cdeb35e609d66218f72f45d5",
+        "code_file": "src/pipeline.py",
+        "code_sha256": "02641ec5e775578dc78f8605fe20d83a78d45ca26040910087b029a6b5f31565",
+        "tests_sha256": "ba7dd2df4072f7050e842ba8dca138d89e22961d9ecf1925c280f1e3e88a3a16",
+        "environment_file": "environment.json",
+        "environment_sha256": "6cc1eca15e159945147029dab2d81e9173c6a9701faea20372d82f11f3cc2f54",
+        "output_file": "outputs/C.csv",
+        "output_sha256": "3722b1b7946714313b96995583784d6a2f96bf14556b164cd89ee3b93073386f",
+        "document_count": 24,
+        "parameters": {
+          "lowercase": true,
+          "keep_hyphenated": false,
+          "min_token_length": 2
+        }
+      }
+    },
+    {
+      "condition": "D",
+      "source_commit": "3a8e09fa85a5f717b8edffd9c5385fcfd416162f",
+      "original_manifest_git_blob_sha": "d997f579f9187cca87fca82a4a0aa7f121355eee",
+      "config": {
+        "input_file": "data/raw/homework_texts.csv",
+        "output_file": "outputs/D.csv",
+        "dataset_version": "module01_homework_v1",
+        "method_version": "regex_tokenizer_v2",
+        "lowercase": true,
+        "keep_hyphenated": true,
+        "min_token_length": 2
+      },
+      "manifest": {
+        "run_id": "2026-11-29T14:02:12.204794+00:00",
+        "dataset_version": "module01_homework_v1",
+        "method_version": "regex_tokenizer_v2",
+        "model_version": "not_applicable_lab1",
+        "split_version": "not_applicable_lab1",
+        "git_commit": "not_available",
+        "python_version": "3.13.18",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "input_file": "data/raw/homework_texts.csv",
+        "input_sha256": "7420f3d9ada0ff181a5d6951c25b09c0e9e49c0697b70df0f23bb23c6f79e41c",
+        "config_file": "config.json",
+        "config_sha256": "4ff8716b2b56ab65a7f238f1ef21f62c501d329ebb1ef6549e692e9cdf7d18e3",
+        "code_file": "src/pipeline.py",
+        "code_sha256": "02641ec5e775578dc78f8605fe20d83a78d45ca26040910087b029a6b5f31565",
+        "tests_sha256": "ba7dd2df4072f7050e842ba8dca138d89e22961d9ecf1925c280f1e3e88a3a16",
+        "environment_file": "environment.json",
+        "environment_sha256": "6cc1eca15e159945147029dab2d81e9173c6a9701faea20372d82f11f3cc2f54",
+        "output_file": "outputs/D.csv",
+        "output_sha256": "ec40d0d317f496a62822b12e7968e91b54c175ac0a5f2222e72cdc10799ea5c3",
+        "document_count": 24,
+        "parameters": {
+          "lowercase": true,
+          "keep_hyphenated": true,
+          "min_token_length": 2
+        }
+      }
+    },
+    {
+      "condition": "transfer",
+      "source_commit": "3a8e09fa85a5f717b8edffd9c5385fcfd416162f",
+      "original_manifest_git_blob_sha": "c46fac821a4336c4fbcda035f92d62cd69e66831",
+      "config": {
+        "input_file": "data/raw/transfer_texts.csv",
+        "output_file": "outputs/transfer.csv",
+        "dataset_version": "module01_transfer_v1",
+        "method_version": "regex_tokenizer_v2",
+        "lowercase": true,
+        "keep_hyphenated": false,
+        "min_token_length": 1
+      },
+      "manifest": {
+        "run_id": "2026-11-29T14:02:12.265194+00:00",
+        "dataset_version": "module01_transfer_v1",
+        "method_version": "regex_tokenizer_v2",
+        "model_version": "not_applicable_lab1",
+        "split_version": "not_applicable_lab1",
+        "git_commit": "not_available",
+        "python_version": "3.13.18",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "input_file": "data/raw/transfer_texts.csv",
+        "input_sha256": "cbf4c5f664e3609103b591936d604fb1460fd209ec1d3e42cbf752bfd496a11c",
+        "config_file": "config.json",
+        "config_sha256": "0b510ef117cbe311edf7dca6ba5a2dec96b71480fad99e19906e4528b74610ec",
+        "code_file": "src/pipeline.py",
+        "code_sha256": "02641ec5e775578dc78f8605fe20d83a78d45ca26040910087b029a6b5f31565",
+        "tests_sha256": "ba7dd2df4072f7050e842ba8dca138d89e22961d9ecf1925c280f1e3e88a3a16",
+        "environment_file": "environment.json",
+        "environment_sha256": "6cc1eca15e159945147029dab2d81e9173c6a9701faea20372d82f11f3cc2f54",
+        "output_file": "outputs/transfer.csv",
+        "output_sha256": "4df86c4c5d76835fee91bb76dd7e7cad0c010cb152edaf16f6c07e402d240f01",
+        "document_count": 10,
+        "parameters": {
+          "lowercase": true,
+          "keep_hyphenated": false,
+          "min_token_length": 1
+        }
+      }
+    }
+  ]
+}
