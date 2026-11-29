@@ -1,6 +1,6 @@
 {
-  "python_version": "3.13.14",
-  "python_executable": "C:\\Users\\вероничка\\Desktop\\cl_module01_project\\cl_module01_my_project\\.venv\\Scripts\\python.exe",
-  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.13.18",
+  "python_executable": "/opt/hostedtoolcache/Python/3.13.18/x64/bin/python",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "external_packages": []
 }
